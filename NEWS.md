@@ -1,5 +1,7 @@
 # comorbidity (development version)
 
+* Added the codes B23 (HIV/AIDS) and I73.9 (peripheral vascular disease) to the Swedish version of the Charlson comorbidity score, as in Table 1 of Ludvigsson et al. (2021).
+
 # comorbidity 1.1.0
 
 * Added a second version of the ICD10-AM score including U codes to "increases the capture of some chronic conditions up to 15-fold", [according to the Australian Institute of Health and Welfare](https://www.aihw.gov.au/reports/chronic-disease/supplementary-codes-for-chronic-conditions/summary) (#72, thanks to @DesiQuintans for contributing this);
